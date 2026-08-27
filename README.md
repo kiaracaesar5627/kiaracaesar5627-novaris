@@ -29,17 +29,22 @@ Copy `.env.example` → `.env.local`:
 | `/about` | Company story |
 | `/contact` | Contact / mailto |
 
-## Deploy on Vercel (separate project)
+## Deploy on Vercel
 
-1. Create a **new** Vercel project (suggested name: `kiaracaesar5627-novaris`)
-2. Root directory: `submissions/kiaracaesar5627-novaris`
-3. Set env vars:
-   - `NEXT_PUBLIC_SITE_URL` → production Novaris URL (e.g. `https://novaris-kiaracaesar5627.vercel.app`)
+1. Import **https://github.com/kiaracaesar5627/kiaracaesar5627-novaris** in Vercel
+2. Root directory: `.` (repo root — not a monorepo subdirectory)
+3. Production branch: `master`
+4. Set env vars:
+   - `NEXT_PUBLIC_SITE_URL` → `https://kiaracaesar5627-novaris.vercel.app`
    - `NEXT_PUBLIC_INTERVIEW_ROOM_URL` → `https://kiaracaesar5627-project-4.vercel.app`
-4. Deploy: `npx vercel deploy --prod --yes`
+5. Deploy: `npx vercel deploy --prod --yes`
 
 Then set `NEXT_PUBLIC_NOVARIS_URL` on the **Interview Room** app to this Novaris URL.
 
+## Repository
+
+**GitHub:** https://github.com/kiaracaesar5627/kiaracaesar5627-novaris
+
 ## Related
 
-- **Interview Room** (product): `../kiaracaesar5627-project-5`
+- **Interview Room** (product): https://github.com/kiaracaesar5627/hult-cohort-program (submissions/kiaracaesar5627-project-5)
